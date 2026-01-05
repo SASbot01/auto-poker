@@ -1,0 +1,31 @@
+# Archivos y directorios a ignorar
+
+# Node modules
+node_modules/
+package-lock.json
+
+# Base de datos
+*.db
+*.db-journal
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build
+dist/
+build/
+
+# Temporal
+.tmp/
+temp/

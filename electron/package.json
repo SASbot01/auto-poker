@@ -1,0 +1,12 @@
+{
+    "name": "poker-assistant-electron",
+    "version": "1.0.0",
+    "main": "main.js",
+    "type": "module",
+    "scripts": {
+        "dev": "electron ."
+    },
+    "devDependencies": {
+        "electron": "^31.3.1"
+    }
+}
